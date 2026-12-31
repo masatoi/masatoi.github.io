@@ -16,3 +16,8 @@ Thumbs.db
 
 *~
 .#*
+
+# Dependencies
+node_modules/
+.bundle/
+vendor/bundle/
