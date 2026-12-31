@@ -37,6 +37,10 @@ production_url : https://masatoi.github.io
 
 plugins: ["jekyll-sitemap", "jekyll-seo-tag"]
 
+# Posts per page on the home page
+paginate: 10
+paginate_path: /page:num/
+
 # All Jekyll-Bootstrap specific configurations are namespaced into this hash
 #
 JB :

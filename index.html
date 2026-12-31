@@ -1,0 +1,42 @@
+---
+layout: page
+title: masatoi.github.io
+tagline: Index
+---
+{% include JB/setup %}
+
+{% for post in paginator.posts %}
+<h2><a href="{{ post.url }}">{{ post.date | date: '%Y-%m-%d' }}: {{ post.title | escape }}</a></h2>
+
+<p>{{ post.summary }}</p>
+
+<p><a href="{{ post.url }}">続きを読む</a></p>
+
+<hr>
+{% endfor %}
+
+{% if paginator.total_pages > 1 %}
+<div class="pagination pagination-centered">
+  <ul>
+    {% if paginator.previous_page %}
+    <li><a href="{{ paginator.previous_page_path }}" rel="prev">&larr; 前へ</a></li>
+    {% else %}
+    <li class="disabled"><span>&larr; 前へ</span></li>
+    {% endif %}
+    {% for number in (1..paginator.total_pages) %}
+    {% if number == paginator.page %}
+    <li class="active"><span aria-current="page">{{ number }}</span></li>
+    {% elsif number == 1 %}
+    <li><a href="/">1</a></li>
+    {% else %}
+    <li><a href="{{ site.paginate_path | replace: ':num', number }}">{{ number }}</a></li>
+    {% endif %}
+    {% endfor %}
+    {% if paginator.next_page %}
+    <li><a href="{{ paginator.next_page_path }}" rel="next">次へ &rarr;</a></li>
+    {% else %}
+    <li class="disabled"><span>次へ &rarr;</span></li>
+    {% endif %}
+  </ul>
+</div>
+{% endif %}
