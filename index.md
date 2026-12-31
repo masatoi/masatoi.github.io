@@ -9,7 +9,9 @@ tagline: Index
 
 ## <a href="{{ post.url }}">{{post.date | date: '%Y-%m-%d'}}: {{ post.title }}</a>
 
-{{ post.content }}
+{{ post.summary }}
+
+<a href="{{ post.url }}">続きを読む</a>
 
 <hr>
 

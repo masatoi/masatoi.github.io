@@ -11,6 +11,13 @@ highlighter: rouge
 #
 title : masatoi.github.io
 tagline: masatoi's blog
+description: 日々の技術的なメモなど。Common Lispの話題が多い。
+lang: ja
+locale: ja_JP
+timezone: Asia/Tokyo
+logo: /images/logo.jpg
+twitter:
+  username: masatoi0
 author :
   name : Satoshi Imai
   email : satoshi.imai@gmail.com
