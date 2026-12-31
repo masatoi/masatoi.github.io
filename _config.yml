@@ -108,7 +108,7 @@ JB :
         site_id : 'SITE ID'
     google : 
         # GA4 measurement ID (e.g. 'G-XXXXXXXXXX'). No tag is emitted while blank.
-        measurement_id :
+        measurement_id : 'G-B8QJVKK2QX'
     getclicky :
       site_id : 
     mixpanel :
