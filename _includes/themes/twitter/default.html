@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     {% include JB/analytics %}
-    <title>{{ page.title }}</title>
+    <title>{{ page.title }}{% if paginator.page > 1 %} ({{ paginator.page }}ページ目){% endif %}</title>
 
     <!-- Enable responsive viewport -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
